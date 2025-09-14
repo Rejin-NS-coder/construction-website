@@ -1,0 +1,790 @@
+*{
+    background: scroll;
+    padding: 0;
+}
+.hed1{
+    display: flex;
+}
+.img{
+    margin-top: 10px;
+}
+.hed2{
+    display: flex;
+margin-left: 10px;
+}
+.hell{
+    display: flex;
+}
+.hed3{
+    display: flex;
+    margin-top: 18px;
+    margin-left: 10px;
+    height: fit-content;
+    border-radius: 3px;
+    gap: 10px;
+}
+.hd{
+    margin-top: 17px;
+    margin-left: 10px;
+    height: fit-content;
+    border-radius: 3px;
+}
+.hd2{
+    margin-top: 17px;
+    margin-left: 10px;
+    height: fit-content;
+    border-radius: 3px 3px;
+}
+#registerBtn{
+    margin-left: 650px;
+    color: white;
+    background-color: rgb(8, 181, 106);
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+}
+.h1,.h2,.h3,.h4{
+    color: white;
+}
+#registerBtn:hover{
+    color: rgb(233, 53, 113);
+    background-color: white;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+    z-index: 10;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 10px 10px 0 rgb(3, 246, 250);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: black;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    background-color: #45a049;
+}
+
+.success-message {
+    color: #4CAF50;
+    margin-top: 10px;
+    display: none;
+}
+.log{
+    display: flex;
+}
+.log1{
+    display: flex;
+    margin-left: 50px;
+}
+.lo2{
+     margin-left: 10px;
+}
+
+.log4{
+    display: flex;
+}
+.log3{
+    display: flex;
+    margin-left: 18%;
+}
+.log4{
+    display: flex;
+    margin-left: 5px;
+}
+.log5{
+    display: flex;
+margin-left: 25%;
+}
+.log6{
+    display: flex;
+}
+.hom1{
+    background-color:rgb(8, 181, 106);
+    color: whitesmoke;
+    height: 70px;
+    width: 900px;
+    align-items: center;
+    position: relative;
+    z-index: 3;
+    top: 30px;
+    margin-left: 7%;
+    align-items: center;
+    cursor: pointer;
+    
+}
+.hom2,li{
+    display: flex;
+    padding:12px;
+    margin-left: 8px;
+    color: white;
+}
+.h{
+    text-decoration: none;
+    color: white;
+}
+.h1{
+    text-decoration: none;
+    color: white;
+}
+.h2{
+    text-decoration: none;
+    color: white;
+}
+.h3{
+    text-decoration: none;
+    color: white;
+}
+.h4{
+    text-decoration: none;
+    color: white;
+}
+.h5{
+    text-decoration: none;
+    color: white;
+}
+.h:hover{
+    color: rgb(233, 53, 113);
+}
+.h1:hover{
+    color:rgb(233, 53, 113);
+}
+.h2:hover{
+    color: rgb(233, 53, 113);
+}
+.h3:hover{
+    color: rgb(233, 53, 113);
+}
+.h4:hover{
+    color:rgb(233, 53, 113) ;
+}
+.h5:hover{
+    color: rgb(233, 53, 113);
+}
+.hom4{
+    margin-left: 150px;
+    color: white;
+    background-color: rgb(8, 181, 106);
+    cursor: pointer;
+    border: none;
+}
+.hom4:hover{
+    color:rgb(233, 53, 113) ;
+    background-color: white;
+}
+.bg1{
+    position: relative;
+    scroll-behavior: smooth;
+
+}
+.bg2{
+    position: absolute;
+    top: 70%;
+    color:white;
+    margin-left: 60px;
+    padding: 5px;
+    font-style: bold;
+}
+.bg2{
+    font-size: larger;
+    z-index: 5;
+}
+.a1{
+    color: rgb(0, 255, 145);
+}
+.a2{
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.15s;
+}
+.a2:hover{
+    color:rgb(0, 255, 145) ;
+}
+.obt2{
+    border-radius: 100px;
+}
+#ont2{
+    border-radius: 60px;
+}
+.obt1{
+    display: inline-block;
+    color: black;
+}
+
+.obt3{
+    display: inline-block;
+    border-radius: 50%;
+    margin-left: 30px;
+}
+.obt4{
+    display: inline-block;
+    padding: 3px;
+    color: rgb(8, 181, 106);
+}
+.obt5{
+    color:rgb(8, 181, 106);
+}
+.obt2{
+    border-radius: 5px;
+    border-color:rgba(130, 7, 89, 0.842);
+    border-style: solid;
+    width: auto;
+
+}
+.obt{
+    z-index: 3;
+    top: 180%;
+    position: absolute;
+    margin-left: 180px;
+}
+.obt1:hover{
+    background-color:rgba(138, 31, 192, 0.828);
+}
+
+.wor{
+    display: flex;
+    position: relative;
+    margin-right: 70px;
+}
+.wor1{
+    margin-top: 300px;
+    margin-left: 70px;
+    display: flex;
+    position: relative;
+    z-index: 1;
+}
+.wor2{
+    display: flex;
+    position: absolute;
+    margin-left: 400px;
+    top: 60%;
+    z-index: 3;
+}
+.wor3{
+    display: inline;
+    top: 32%;
+    position: absolute;
+    margin-left: 60%;
+    font-size: larger;
+    border-radius: 2px;
+    border-color:  rgb(8, 181, 106);
+    border-style: solid;
+    width: 400px;
+}
+.bbox1{
+    background-color: rgb(168, 166, 166);
+    width: 900px;
+    height: 200px;
+    margin-top: 180px;
+    text-align: center;
+    margin-left: 70px;
+}
+.bbox2{
+    padding-top: 20px;
+    color: white;
+}
+.bbox3{
+    background-color:  rgb(8, 181, 106);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+.bbox3:hover{
+    color: rgb(233, 53, 113);
+    background-color: white;
+}
+.off1{
+    text-align: center;
+    margin-top: 100px;
+}
+.ct1{
+    align-content: center;
+    margin-left: 40px;
+}
+.ct{
+    border-color: rgb(8, 181, 106);
+    border-radius: 2px;
+    border-style: solid;
+    width: 230px;
+    height: 300px;
+    margin-left: 80px;
+    display: inline-block;
+    margin-top: 100px;
+}
+.ct3:hover{
+    background-color:rgb(8, 181, 106) ;
+    color: aliceblue;
+}
+.ct3{
+    margin-left: 30px;
+    color: white;
+    background-color: darkseagreen;
+    border: none;
+    width: 100px;
+    height: 50px;
+    margin-top: 40px;
+    cursor: pointer;
+}
+.counter-container{
+    margin-left: 30px;
+    color: white;
+    background-color: darkseagreen;
+    border: none;
+    width: 100px;
+    height: 50px;
+    margin-top: 40px;
+    cursor: pointer;
+    z-index: 6;
+}
+.cct{
+    background-color: #040e26;
+    width: 500px;
+    height: 600px;
+    color: white;
+    margin-top: 80px;
+    display: flex;
+}
+.cct1{
+    margin-top: 20px;
+    padding: 50px;
+    margin-left: 100px;
+    text-align: left;
+}
+.cct2{
+    display: inline;
+    margin-left: 100px;
+    z-index: 1;
+    position: relative;
+}
+.cct3{
+    z-index: 4;
+    color: white;
+    position: absolute;
+    top: 220px;
+    background:rgba(136, 237, 192, 0.723);
+    padding: 3px;
+
+}
+.cct4{
+    z-index: 4;
+    color:rgb(8, 181, 106) ;
+    position: absolute;
+    top: 320px;
+    padding: 3px;
+    margin-left: 3px;
+}
+.lp{
+    margin-top: 100px;
+}
+.lp1{
+    text-align: center;
+}
+.lp2{
+    margin-top: 50px;
+}
+.lp3{
+    position: relative;
+    display: inline-flex;
+    margin-left: 50px;
+}
+.lp4{
+    background-color:rgba(93, 238, 240, 0.828);
+    color: black;
+    position: absolute;
+    top: 190px;
+    margin-left: 50px;
+    border-radius: 2px;
+    padding: 5px 10px;
+    background-size: 30px;
+}
+.lp4:hover{
+      background-color:rgb(0, 237, 254);
+      color: white;
+}
+.lp5{
+    margin-top: 100px;
+}
+.lp6{
+    position: relative;
+    display: inline-flex;
+    margin-left: 50px;
+    z-index: 5;
+
+}
+.lp7{
+    background-color: rgba(136, 237, 192, 0.723);
+    color: black;
+    position: absolute;
+    top: 190px;
+    margin-left: 50px;
+    border-radius: 3px;
+    padding: 5px 10px;
+    display: block;
+}
+.lp7:hover{
+    background-color: rgb(8, 181, 106);
+    color: white;
+}
+.text1{
+    text-align: center;
+    margin-top: 200px;
+}
+.container{
+    margin: 100px 0 0 200px;
+    width: 50%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-left: 24%;
+}
+.container img{
+    width: 30%;
+    height: 60%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: all ease-in-out 0.5s;
+}
+.container img:hover{
+    width: 50%
+}
+
+.lbu1{
+    text-align: center;
+}
+.blog{
+    margin-top: 100px;
+    border-style: solid;
+    border-radius: 3px;
+    border-color: rgb(8, 181, 106);
+    height: 400px;
+    width: 347px;
+    display: inline-flex;
+
+}
+.blog2{
+    z-index: 1;
+    margin-left: 50px;
+    display: inline-flex;
+    position: relative;
+}
+.blog3{
+    color: white;
+    background-color:rgb(8, 181, 106);
+
+
+}
+.blog3{
+    position: absolute;
+    top: 5650px;
+    z-index: 10;
+    margin-left: 90px;
+    cursor: pointer;
+
+}
+.blog4{
+    margin-left: 50px;
+    cursor: pointer;
+}
+.blog5{
+    margin-left: 130px;
+}
+.blog6{
+    background-color: rgb(8, 181, 106);
+    border-radius: 4px;
+    padding: 6px;
+    border:rgb(8, 181, 106) ;
+    cursor: pointer;
+}
+.blog6:hover{
+    background-color: white;
+    color:rgb(233, 53, 113);
+}
+.blog4:hover{
+    color: rgb(8, 181, 106);
+}
+.blog3:hover{
+    background-color: white;
+    color: black;
+}
+.last1{
+    margin-top: 100px;
+}
+.last2{
+    background-color: black;
+    height: 400px;
+    width: 1060px;
+    display: inline-flex;
+
+}
+.last3{
+    color: rgb(255, 255, 255);
+    margin-left: 40px;
+    padding-top: 30px;
+    
+}
+.ltt2{
+    padding: 5px;
+}
+#lit1{
+    margin-right: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#lit2{
+    margin-right: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#lit3{
+    border-radius: 5px;
+    cursor: pointer;
+}
+.abc{
+    cursor: pointer;
+}
+.last4{
+    color: white;
+}
+.last4{
+    margin-left: 40px;
+    padding-top: 30px;
+    text-transform: uppercase;
+}
+.ltt3:hover{
+    color: rgb(233, 53, 113);
+}
+.ltt5{
+    color: white;
+    padding-top: 85px;
+    margin-left: 20px;
+    text-transform: uppercase;
+}
+#lit1:hover{
+    background-color: rgb(233, 53, 113);
+}
+#lit2:hover{
+    background-color: rgb(233, 53, 113);
+}
+#lit3:hover{
+    background-color: rgb(233, 53, 113);
+}
+.ltt1:hover{
+       color: rgb(233, 53, 113);
+}
+.abc:hover{
+    color: rgb(233, 53, 113);
+}
+.ltt3:hover{
+    color: rgb(233, 53, 113);
+}
+.a:hover{
+    color: rgb(233, 53, 113);
+}
+.b:hover{
+    color: rgb(233, 53, 113);
+}
+.c:hover{
+    color: rgb(233, 53, 113);
+}
+.d:hover{
+    color: rgb(233, 53, 113);
+}
+.e:hover{
+    color: rgb(233, 53, 113);
+}
+.f:hover{
+    color: rgb(233, 53, 113);
+}
+.g:hover{
+    color: rgb(233, 53, 113);
+}
+.h:hover{
+    color: rgb(233, 53, 113);
+}
+.i:hover{
+    color: rgb(233, 53, 113);
+}
+.j:hover{
+    color:rgb(233, 53, 113);
+}
+.k:hover{
+    color: rgb(233, 53, 113);
+}
+.l:hover{
+    color: rgb(233, 53, 113);
+}
+.m:hover{
+    color: rgb(233, 53, 113);
+}
+.ltt4:hover{
+    color: rgb(233, 53, 113);
+}
+.last5{
+    color: white;
+    padding: 4px;
+    margin-left: 10pxpx;
+    text-transform: uppercase;
+}
+.ltt3{
+    cursor: pointer;
+}
+.a{
+    cursor: pointer;
+}
+.b{
+    cursor: pointer;
+}
+.c{
+    cursor: pointer;
+}
+.d{
+    cursor: pointer;
+}
+.e{
+    cursor: pointer;
+}
+.f{
+    cursor: pointer;
+}
+.g{
+    cursor: pointer;
+}
+.h{
+    cursor: pointer;
+}.i{
+    cursor: pointer;
+}
+.ltt4{
+    cursor: pointer;
+}
+.j{
+    cursor: pointer;
+}
+.k{
+    cursor: pointer;
+}
+.l{
+    cursor: pointer;
+}
+.m{
+    cursor: pointer;
+}
+.last6{
+    color: white;
+    margin-top: 15px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+.n{
+    cursor: pointer;
+    padding-left: 10px;
+}
+.o{
+    cursor: pointer;
+}
+.p{
+    cursor: pointer;
+}
+.re{
+    margin-left: 10px;
+}
+.re:hover{
+     
+    color: rgb(233, 53, 113);
+}
+.n:hover{
+     
+    color: rgb(233, 53, 113);
+}
+.o:hover{
+     
+    color: rgb(233, 53, 113);
+}
+.p:hover{
+     
+    color: rgb(233, 53, 113);
+}
+.last1{
+    z-index: 1;
+    position: relative;
+}
+.copy{
+    z-index: 5;
+    position: absolute;
+    top: 6250px;
+}
+.copy2{
+    color: rgb(1, 244, 147);
+    text-align: center;
+    cursor: pointer;
+    font-style:italic;
+    text-transform: uppercase;
+    margin-left: 5px;
+}
+.copy2:hover{
+    color: rgba(247, 20, 20, 0.915);
+}
